@@ -7,6 +7,8 @@ No fleshed out Dni but kindly refrain from interacting if your; TRASH. Darkship.
 I DO read dnis when we come across new accounts, and We block freely. If you’re blocked, it’s probably because you give bad vibes/upset one/all of us and/or we’re listed in your dni
 
 im pretty chill. i think 
+
+⚠️ this is a wip. lol ⚠️ 
 <!--
 **common-wubbox/common-wubbox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
