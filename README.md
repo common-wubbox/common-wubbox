@@ -6,7 +6,7 @@ No fleshed out Dni but kindly refrain from interacting if your; TRASH. Darkship.
 
 I DO read dnis when we come across new accounts, and We block freely. If you’re blocked, it’s probably because you give bad vibes/upset one/all of us and/or we’re listed in your dni
 
-im pretty chill. i think 
+im pretty chill. i think . may or may not have a few mental issues. so please try and be patient. if i say or do anything offensive i apologize, and will take full accountability 
 
 ⚠️ this is a wip. lol ⚠️ 
 <!--
