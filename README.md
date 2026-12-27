@@ -1,6 +1,6 @@
 ## eep Hi there 👋
 <p align="center">
-  <img width="460" height="300" src="[https://picsum.photos/460/300](https://cdn.discordapp.com/attachments/1018734541340418100/1586487635918987395/IMG_8060.gif?ex=6b3223ff&is=6b30d27f&hm=fa35d48f0f0f8982ddfdf62a6dfd30ce6c4c131a8e042e652d7c73c4454303b6&)">
+  <img width="460" height="300" src="IMG_8060.gif">
 </p>
 No fleshed out Dni but kindly refrain from interacting if your; TRASH. Darkship. Anti kin/alterhuman/irl, Syscorse focused account/user (any side). 
 
